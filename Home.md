@@ -31,15 +31,14 @@ Follow these steps to get the **Book Recommendation Service** running locally on
 
 ## Steps
 
-1. Clone the Repository
-Inside terminal, run:
-git clone https://github.com/orion28k/Book-Reccomendation-Service.git
+### 1. Clone the Repository
+Run: git clone https://github.com/orion28k/Book-Reccomendation-Service.git
 cd Book-Reccomendation-Service
 
 ### 2. Open the solution file in visual studio (or preferred IDE)
 
 ### 3. Restore Dependencies
-   In terminal, run: dotnet restore
+   Run: dotnet restore
 
 ### 4. Set up Database
     Run: dotnet ef database update
