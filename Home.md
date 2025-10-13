@@ -1,2 +1,60 @@
-This is a book recommendation project that lets you know what books are owned or not, allows for ownership of said books, allows for ratings and reviews of the books, and utilizes google books to save real reviews, all stored in a docker file. This project uses Postgres database.
+This Book Recommendation Service is a web-based application built with ASP.NET Core MVC that allows users to browse, view, and manage information about books. This project lays the groundwork for a soon to be complete recommendation engine, where book data (ISBN, author, genre, etc.) is stored in a structured PostgreSQL database.
+
+## Overview
+The Book Recommendation Service stores and manages book data (such as title, author, genre, and ISBN) using a Model–View–Controller (MVC) structure.  
+
+It also supports CRUD operations (Create, Read, Update, Delete) which prepares the groundwork for future feature implementation such as randomized book recommendations and API integration.
+
+**Tech Stack**
+
+Frontend | Razor Views (HTML/CSS)
+Backend | ASP.NET Core MVC (.NET 8)
+Database | PostgreSQL
+Language | C#
+Version Control | Git / GitHub
+Environment | Visual Studio or VS Code
+Containerization | Docker and Docker Compose
+
+# Setup & Installation
+
+Follow these steps to get the **Book Recommendation Service** running locally on your machine.
+
+---
+
+## Requirements
+- [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download)
+- Visual Studio or Visual Studio Code
+- SQL Server / SQLite
+- Git / Github
+
+---
+
+## Steps
+
+1. Clone the Repository
+Inside terminal, run:
+git clone https://github.com/orion28k/Book-Reccomendation-Service.git
+cd Book-Reccomendation-Service
+
+### 2. Open the solution file in visual studio (or preferred IDE)
+
+### 3. Restore Dependencies
+   In terminal, run: dotnet restore
+
+### 4. Set up Database
+    Run: dotnet ef database update
+
+### 5. Start the app
+    Run: dotnet run
+
+
+
+
+   
+
+
+ 
+
+
+
 
