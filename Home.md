@@ -47,8 +47,21 @@ cd Book-Reccomendation-Service
     Run: dotnet run
 
 
+## Docker Setup Instructions
+To run the application in Docker:
 
-
+1. Build the image:
+   ```bash
+   docker build -t book-recommendation-service .
+   ```
+2. Run the container:
+   ```bash
+   docker run -d -p 8080:80 book-recommendation-service
+   ```
+3. Or use Docker Compose for a full environment:
+   ```bash
+   docker-compose up --build
+   ```
    
 
 
