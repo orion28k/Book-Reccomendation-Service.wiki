@@ -50,7 +50,7 @@ dotnet ef database update
 
 ### 5. Start the app
 ```bash
-    Run: dotnet run
+dotnet run
 ```
 
 
