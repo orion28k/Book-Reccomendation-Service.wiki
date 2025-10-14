@@ -1,4 +1,4 @@
-# Developer Guide (Current Implementation – v0.1)
+# Developer Guide (v0.1)
 
 > For developers working on or maintaining the current version of the Book Recommendation Service
 
@@ -12,7 +12,7 @@ Currently, it includes:
 - A `HomeController` with basic view routing  
 - Configuration through `Program.cs` and `appsettings.json`  
 
-## ⚙️ How It Works (Current State)
+## How It Works 
 
 ### 1. **Entry Point**
 The application starts from `Program.cs`, which configures routing and middleware.
@@ -29,6 +29,7 @@ By default, all traffic goes to `HomeController → Index()`.
 ---
 
 ### 2. **Controllers**
+
 #### `HomeController.cs`
 Handles navigation between main pages.
 
@@ -79,7 +80,7 @@ Currently, this model is **not connected** to any database or service layer.
 
 ---
 
-## 🧩 Dependencies
+## Dependencies
 This project uses:
 - **.NET 8.0 (or .NET 7.0)** SDK  
 - **ASP.NET Core MVC Framework**  
