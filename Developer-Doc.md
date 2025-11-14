@@ -125,9 +125,9 @@ docker-compose.yml
 ```
 
 
-<html>
+```<html>
 <body>
-<!--StartFragment--><h3 data-start="3591" data-end="3634"><strong data-start="3595" data-end="3634">Architecture Layer Responsibilities</strong></h3>
+<!--StartFragment--><h3 data-start="3398" data-end="3437">Architecture Layer Responsibilities</h3>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 Layer | Responsibility
 -- | --
@@ -139,3 +139,4 @@ API | Routing, controllers, views, Swagger configuration
 </div></div><!--EndFragment-->
 </body>
 </html>
+```
