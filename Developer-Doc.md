@@ -125,18 +125,11 @@ docker-compose.yml
 ```
 
 
-```<html>
-<body>
-<!--StartFragment--><h3 data-start="3398" data-end="3437">Architecture Layer Responsibilities</h3>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Layer | Responsibility
--- | --
-Domain | Core entities and business rules independent of other layers
-Application | Business logic, services, and use-case orchestration (planned)
-Infrastructure | Database interactions, persistence, external APIs (planned)
-API | Routing, controllers, views, Swagger configuration
+### Architecture Layer Responsibilities
 
-</div></div><!--EndFragment-->
-</body>
-</html>
-```
+| Layer         | Responsibility                                                                                 |
+|--------------|-------------------------------------------------------------------------------------------------|
+| Domain       | Core entities and business rules independent of other layers.                                   |
+| Application  | Business logic, services, and use-case orchestration (planned).                                 |
+| Infrastructure | Database interactions, persistence, and external APIs (planned).                              |
+| API          | Routing, controllers, views, and Swagger configuration.                                         |
