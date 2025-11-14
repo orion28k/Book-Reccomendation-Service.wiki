@@ -149,3 +149,15 @@ http://localhost:5000/swagger
 ### Current State:
 * Swagger UI loads correctly
 * No endpoints appear yet because no controllers have been implemented
+
+## Docker Support
+The application now supports containerized execution.
+
+### To Run With Docker
+```bash
+docker compose up
+```
+Then visit
+```bash
+http://localhost:5000
+```
