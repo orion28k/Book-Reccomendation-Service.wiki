@@ -133,3 +133,19 @@ docker-compose.yml
 | Application  | Business logic, services, and use-case orchestration (planned).                                 |
 | Infrastructure | Database interactions, persistence, and external APIs (planned).                              |
 | API          | Routing, controllers, views, and Swagger configuration.                                         |
+
+## Swagger / API Documentation
+
+Swagger / Swashbuckle support has been successfully added to the project.
+
+### Swagger Access
+
+Start the application and open:
+```bash
+
+http://localhost:5000/swagger
+```
+
+Current State:
+Swagger UI loads correctly
+No endpoints appear yet because no controllers have been implemented
