@@ -146,6 +146,6 @@ Start the application and open:
 http://localhost:5000/swagger
 ```
 
-Current State:
-Swagger UI loads correctly
-No endpoints appear yet because no controllers have been implemented
+### Current State:
+* Swagger UI loads correctly
+* No endpoints appear yet because no controllers have been implemented
