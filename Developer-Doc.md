@@ -115,13 +115,15 @@ This project uses:
 
 The project now follows a multi-layer Clean Architecture approach. The project structure includes:
 Updated Solution Architecture
-src/
+```src/
  ├── BookRec.Api/              → Main ASP.NET MVC application & Swagger setup
  ├── BookRec.Application/      → Business logic layer (currently empty scaffolding)
  ├── BookRec.Domain/           → Domain entity classes (Book.cs, User.cs)
  ├── BookRec.Infrastructure/   → Foundation for database connectivity and service providers
 Dockerfile
 docker-compose.yml
+```
+
 
 <html>
 <body>
