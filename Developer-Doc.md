@@ -1,49 +1,79 @@
-# Developer Guide (v0.1)
+# Developer Guide (v1.0)
 
 > For developers working on or maintaining the current version of the Book Recommendation Service
 
 ---
 
 ## Overview
-The **Book Recommendation Service** is a prototype ASP.NET Core MVC web application.  
-Currently, it includes:
-- A basic MVC structure (`Controllers`, `Models`, `Views`)  
-- A simple `Books` model  
-- A `HomeController` with basic view routing  
-- Configuration through `Program.cs` and `appsettings.json`  
+This **Book Recommendation Service** is a backend-driven web application designed to store book and user information, track reading behavior, and provide personalized book recommendations. While the current user-facing web pages are simple, the backend architecture is robust, modular, and ready for expansion.
 
 ## How It Works 
 
-### 1. **Entry Point**
-The application starts from `Program.cs`, which configures routing and middleware.
+### 1. **Architecture**
+The application now follows a Clean Architecture structure:
 
-```csharp
-app.MapControllerRoute(
-    name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}"
-);
-```
+BookRec.Api/ → API layer (Minimal APIs, Swagger)
+BookRec.Application/ → Business logic, DTOs, services
+BookRec.Domain/ → Core domain entities & validation
+BookRec.Infrastructure/ → Database, EF Core, repositories
 
-By default, all traffic goes to `HomeController → Index()`.
+**Domain Layer**
+Contains Book and User entities with validation rules—enforcing title requirements, length limits, IDs,
+preferred genres, and read-book lists.
 
----
+**Application Layer**
+Contains services: BookService, UserService, RecommendationService. These manage workflows like adding books, updating users, tracking reads, and generating recommendations. Uses DTOs to avoid exposing domain models directly.
 
-### 2. **Controllers**
+**Infrastructure Layer**
+Provides database access through EF Core and PostgreSQL. Includes AppDbContext, repository implementations, entity configurations, and migrations.
 
-#### `HomeController.cs`
-Handles navigation between main pages.
+**API Layer**
+Implements Minimal API endpoints in Program.cs. Routes are defined directly there and connected to the application services. Swagger auto-generates documentation
 
-| Method | Route | Description |
-|--------|--------|-------------|
-| `Index()` | `/Home/Index` | Renders the home page |
-| `Privacy()` | `/Home/Privacy` | Renders the privacy policy |
-| `Error()` | `/Home/Error` | Displays an error page if exceptions occur |
+### 2. **Backend Capabilities**
+**Books:**
+ • Create, update, delete books
+ • Search by ID, title, author, genre
+ • Retrieve all books
+**Users:**
+ • Create, update, delete users
+ • Search by ID, username, email
+**Reading Activity:**
+  • Mark books as read
+  • Remove books from read lists
+  • Retrieve a user’s read history
 
-All methods currently **return Razor views**, not JSON responses.
+### 3. **API Overview**
 
----
+**BOOK ENDPOINTS:**
+ GET /books
+ GET /books/{id}
+ GET /books/by-title/{title}
+ GET /books/by-author/{author}
+ GET /books/by-genre/{genre}
+ POST /books
+ PUT /books/{id}
+ DELETE /books/{id}
 
-### 3. **Models**
+**USER ENDPOINTS:**
+
+GET /users/{id}
+GET /users/by-email/{email}
+GET /users/by-username/{username}
+POST /users
+PUT /users/{id}
+DELETE /users/{id}
+READING ACTIVITY ENDPOINTS:
+POST /users/{id}/read/{bookId}
+DELETE /users/{id}/read/{bookId}
+GET /users/{id}/read
+
+ **RECOMMENDATIONS:**
+
+GET /users/{id}/recommendations?limit=10
+
+ Full request/response schemas appear in Swagger:
+ http://localhost:5000/swagge
 
 #### `Books.cs`
 Defines the `Books` entity used to represent book data.
