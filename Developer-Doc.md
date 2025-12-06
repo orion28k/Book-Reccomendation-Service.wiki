@@ -121,6 +121,8 @@ This ensures schema updates are automatically applied.
 ### Prerequisites
 - .NET 8.0 SDK installed
 - Visual Studio 2022 or VS Code with C# extension
+- PostgreSQL or Docker
+- Entity Framework Core
 
 ### Steps
 1. Clone or unzip the project:
@@ -132,7 +134,7 @@ git clone https://github.com/<your-repo>/Book-Reccomendation-Service.git
 ```bash
 dotnet run
 ```
-5. **If Running with docker:**
+5. **If Running with docker: **
 
 ```bash
 docker compose up
