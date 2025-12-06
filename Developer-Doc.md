@@ -134,7 +134,7 @@ git clone https://github.com/<your-repo>/Book-Reccomendation-Service.git
 ```bash
 dotnet run
 ```
-5. **If Running with docker: **
+5. **If running with docker:**
 
 ```bash
 docker compose up
