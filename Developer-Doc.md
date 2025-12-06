@@ -113,6 +113,7 @@ PostgreSQL is used for persistence. AppDbContext manages entities. On startup:
 dbContext.Database.Migrate();
 ```
 This ensures schema updates are automatically applied.
+
 ---
 
 ## How to Run (Developer Setup)
